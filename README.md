@@ -1,16 +1,25 @@
-# React + Vite
+# 📌 Pinterest-like Application (Redux)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Pinterest-inspired image sharing application built using **React.js** and **Redux Toolkit**.  
+Users can browse, save, and manage pins with centralized state management.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- Pinterest-style masonry layout
+- Add / Remove Pins
+- Global state management using Redux Toolkit
+- Search & filter pins
+- Responsive UI (Mobile + Desktop)
+- Toast notifications using React Toastify
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠 Tech Stack
+- React.js
+- Redux Toolkit
+- JavaScript (ES6+)
+- HTML5, CSS3 / Tailwind CSS
+- React Toastify
+- Git & GitHub
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
